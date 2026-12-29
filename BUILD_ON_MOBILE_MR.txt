@@ -1,0 +1,6 @@
+SAISEVA INSURANCE ANDROID PROJECT
+ही ZIP APK नाही; हा Android app source project आहे.
+APK तयार करण्यासाठी हा project GitHub repository मध्ये upload करून Actions workflow चालवावा लागेल.
+Workflow app-debug.apk तयार करेल. हा testing/debug APK आहे; release-signed APK नाही.
+या आवृत्तीत cloud backup, automatic WhatsApp API आणि बंद app असताना scheduled push reminders जोडलेले नाहीत.
+ग्राहकांचा खरा डेटा वापरण्यापूर्वी authentication, secure cloud backend, encryption आणि backup testing आवश्यक आहे.
